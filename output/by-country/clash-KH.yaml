@@ -12,15 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇰🇭 KH 02 - xiaohe
-  type: vless
-  server: 127.0.0.1
-  port: 8080
-  uuid: aaccbba-bcaa-aabc-adbc-cbbbabcaacca
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 127.0.0.1
-- name: 🇰🇭 KH 03 - xiaohe
   type: ss
   server: 164.37.216.9
   port: 19999
@@ -34,7 +25,6 @@ proxy-groups:
   - AUTO
   - 🇰🇭 KH 01 - xiaohe
   - 🇰🇭 KH 02 - xiaohe
-  - 🇰🇭 KH 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -42,6 +32,5 @@ proxy-groups:
   proxies:
   - 🇰🇭 KH 01 - xiaohe
   - 🇰🇭 KH 02 - xiaohe
-  - 🇰🇭 KH 03 - xiaohe
 rules:
 - MATCH,PROXIES
