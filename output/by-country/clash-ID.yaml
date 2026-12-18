@@ -113,7 +113,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
